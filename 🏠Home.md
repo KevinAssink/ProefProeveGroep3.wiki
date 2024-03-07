@@ -4,6 +4,6 @@ Top Down 3D endless runner waar je coins en op pakt terwijl je voorwaarst blijft
 <h2>Rollen</h2>
 
 * **Lead Developer:** Olli Appelt 
-* **Lead Artist:** Ryan van Ingen 
-* **Product Owner:** Ihsan Topcuoglu 
+* **Product Owner:** Ryan van Ingen 
+* **Lead Artist:** Ruben Ros 
 * **SCRUM Master:** Thom Koper 
