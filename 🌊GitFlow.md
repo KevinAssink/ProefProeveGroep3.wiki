@@ -1,5 +1,3 @@
-<h2>🚦GitFlow</h2>
-
 * **Commits:** Short clear name. Description in detail; Changed, Added, Removed, Fixed. Feature clearly explained in initial commit to branch. 
 
 * **Pull Requests:** To merge features, create a pull request and have it checked by the Lead-Developer(Lead-Developer asks approval on his features with other available developer). Immediately implement new features in Develop after merging. If rejected, the pull request must be checked again at: Name, Description, Errors, Merge Conflicts, etc. 
