@@ -25,11 +25,11 @@
 
 <h2>🫱🏻‍🫲🏻Code Conventions</h2>
 
-### **General conventions**
+ **General conventions**
 
 Code lines are not allowed to exceed **120 characters** so that code wil always be readable on most screen sizes. 
 
-### **Namespaces**
+ **Namespaces**
 
 The namespace name is written in UpperCamelCase.
 Every class needs to be inside of a namespace.
@@ -44,7 +44,7 @@ namespace ExampleNamespace
 ```
 
 
-### **Code seperation**
+ **Code seperation**
 
 To seperate code between private, public and functions we a sperator. If there are no for example private's we dont use a seperator for it. 
 ```cs
@@ -65,7 +65,7 @@ public void ExampleFunction
 }
 ```
 
-### **Classes**
+ **Classes**
 
 The Class name is written in UpperCamelCase.
 ```cs
@@ -75,7 +75,7 @@ public class ExampleScript : MonoBehaviour
 }
 ```
 
-### **Functions**
+ **Functions**
 
 The Function name is written in UpperCamelCase.
 ```cs
@@ -165,7 +165,7 @@ public int ExampleInterger
 }
 ```
 
-### **If statements**
+ **If statements**
 
 When there is only 1 line of code after an if statement it needs to be tabbed under the if statement and does not need brackets and same with the else.
 ```cs
@@ -191,7 +191,7 @@ else
 }
 ```
 
-### **For loops**
+ **For loops**
 
 **For** loops are written using the same rules as if statements, When there is only 1 line inside of it it can be written without brackets.
 
@@ -239,7 +239,7 @@ public struct ExampleStruct
 }
 ```
 
-### **Enums**
+ **Enums**
 
 The enum name is written in UpperCamelCase while the constants are in FULL_CAPITALS.
 ```cs
