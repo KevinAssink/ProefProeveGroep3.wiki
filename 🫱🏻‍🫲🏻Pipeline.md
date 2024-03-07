@@ -41,3 +41,24 @@
 * **Blender**
 * **Maya**
 * **Substans Painter**
+
+***
+
+<h2>Import Settings</h2>
+   <ul>
+      <li>Models:</li>
+      <li>Textures:</li>
+      <li>Animations:</li>
+      <li>Shaders:</li>
+      <li>Audio:</li>
+      <li>Sprites:</li>
+      <li>UI Elements</li>
+    </ul>
+
+***
+
+
+<h2>Social</h2>
+
+* Document sharing
+* Communication
