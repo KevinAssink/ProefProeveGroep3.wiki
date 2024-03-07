@@ -1,3 +1,26 @@
+<h2>Defenition of Done</h2>
+
+* **Developers**
+    <ul>
+      <li>Voor de implementatie worden mechanics & features nagekeken door de Lead. Als de Lead niet aanwezig is of zelf gecontroleerd moet worden, wijst hij iemand aan die dat nagaat.</li>
+      <li>Elke mechanic & feature moet vrij zijn van Bugs en onnodige warnings.</li>
+      <li>Er moeten geen lekken in zitten (Unity objecten die niet worden gebruikt destroyen) om performance te verbeteren.</li>
+      <li>Tijdens development gebruik maken van “Debug.Logs” en na implementatie verwijderen.</li>
+      <li>Feature moet in development scene en branch geimplementeerd zijn met alle feature’s waar hij samen mee werkt zonder errors of bugs</li>
+      <li>Code moet voldoen aan de afgesproken code conventie</li>
+    </ul>
+* **Artists**
+    <ul>
+      <li>Moet de huidige stijl volgen.</li>
+      <li>Moet voldoen aan de polygon count eisen.</li>
+      <li>Moet een getextured model zijn.</li>
+      <li>Moet vrij zijn van Ngons en triangle’s</li>
+      <li>Als het object animaties moet hebben dan moeten die af zijn.</li>
+      <li>Er moet een prefab per model zijn.</li>
+      <li>Moet de juiste formaat zijn.(UI)</li>
+      <li>De knoppen hebben een idle en een active versie.(UI)</li>
+    </ul>
+
 <h2>GitFlow</h2>
 
 * **Commits:** Short clear name. Description in detail; Changed, Added, Removed, Fixed. Feature clearly explained in initial commit to branch. 
