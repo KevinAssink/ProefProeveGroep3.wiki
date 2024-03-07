@@ -46,13 +46,13 @@
 
 <h2>📥Import Settings</h2>
    <ul>
-      <li>Models:</li>
-      <li>Textures:</li>
-      <li>Animations:</li>
-      <li>Shaders:</li>
-      <li>Audio:</li>
-      <li>Sprites:</li>
-      <li>UI Elements</li>
+      <li>Models: Format, Polycount(small, medium, large sized), Pivot, Scale.</li>
+      <li>Textures: Format, Resolution</li>
+      <li>Animations: Frames</li>
+      <li>Shaders: Purpose, Kind of</li>
+      <li>Audio: Format, Copyright free</li>
+      <li>Sprites: Format, Resolution</li>
+      <li>UI Elements: Format, Resolution</li>
     </ul>
 
 ***
