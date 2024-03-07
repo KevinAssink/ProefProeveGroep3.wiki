@@ -1,4 +1,4 @@
-<h2>GitFlow</h2>
+<h2>🚦GitFlow</h2>
 
 * **Commits:** Short clear name. Description in detail; Changed, Added, Removed, Fixed. Feature clearly explained in initial commit to branch. 
 
