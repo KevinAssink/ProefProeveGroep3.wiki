@@ -1,4 +1,5 @@
-<h2><ul>
+<h2>Students</h2>
+<ul>
   <li>Developers</li>
     <ul>
       <li><a href="/Documentatie/Studenten/Olli Appelt/">Olli Appelt</a></li>
@@ -12,4 +13,4 @@
       <li><a href="/Documentatie/Studenten/Ryan van Ingen/">Ryan van Ingen</a></li>
       <li><a href="/Documentatie/Studenten/Abdul Rocha/">Abdul Rocha</a></li>
     </ul>
-</ul></h2>
+</ul>
