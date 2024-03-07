@@ -219,7 +219,7 @@ foreach(GameObject gameObject in ExampleList)
 }
 ```
 
-### **Events**
+ **Events**
 
 The Unity event / Action name is written in UpperCamerCase and wil almost always start with 'On'.
 
