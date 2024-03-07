@@ -103,7 +103,7 @@ When there is only 1 line of code inside of an function you can use a lambda exp
 public void ExampleFunction() => SecondExampleFunction();
 ```
 
-### **Variables**
+ **Variables**
 
 **Private variable** names always start with an '_' (Even when serialized) after which it is written in lowerCamelCase.
 ```cs
@@ -228,7 +228,7 @@ public UnityEvent OnExampleEvent;
 
 public Action OnSecondExampleEvent; 
 ```
-### **Structs**
+ **Structs**
 
 The struct name is written in UpperCamelCase and everything inside the struct follows the usual code conventions.
 ```cs
