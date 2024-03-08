@@ -281,7 +281,7 @@ enum ExampleEnum
 ***
 
 
-<h2>👨🏻‍💻Social</h2>
+<h2>👨🏻‍💻Social & Trello</h2>
 
 * Document sharing
 * Communication
