@@ -293,3 +293,4 @@ enum ExampleEnum
 
 ![Styleguide](https://github.com/KevinAssink/ProefProeveGroep3/assets/70954091/b57a26e6-1a8e-49bd-a62a-dbd1481f3ad5)
 
+***
