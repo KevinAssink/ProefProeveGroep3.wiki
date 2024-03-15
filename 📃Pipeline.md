@@ -254,7 +254,7 @@ enum ExampleEnum
 
 <h2>🫱🏻‍🫲🏻Naming Conventions</h2>
 
-* .......
+* ......
 
 ***
 
